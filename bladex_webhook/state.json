@@ -64784,7 +64784,7 @@
   "42229": {
     "snapshot": {
       "price": 270,
-      "remain": 223,
+      "remain": 186,
       "total": 300,
       "prizes": [
         {
@@ -64794,7 +64794,7 @@
         },
         {
           "name": "B賞 UX-03魔導神杖 ★",
-          "remaining": 1,
+          "remaining": 0,
           "total": 1
         },
         {
@@ -64814,12 +64814,12 @@
         },
         {
           "name": "F賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 219,
+          "remaining": 183,
           "total": 294
         },
         {
           "name": "合計",
-          "remaining": 223,
+          "remaining": 186,
           "total": 300
         }
       ]
@@ -68339,7 +68339,7 @@
   "43105": {
     "snapshot": {
       "price": 399,
-      "remain": 54,
+      "remain": 50,
       "total": 74,
       "prizes": [
         {
@@ -68364,27 +68364,27 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 11,
+          "remaining": 10,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 15,
+          "remaining": 13,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 12,
+          "remaining": 11,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 54,
+          "remaining": 50,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1793498734.9606166
+    "last_notified_at": 1796370346.560206
   },
   "43130": {
     "snapshot": {
