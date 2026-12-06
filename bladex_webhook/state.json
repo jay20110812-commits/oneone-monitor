@@ -64784,12 +64784,12 @@
   "42229": {
     "snapshot": {
       "price": 270,
-      "remain": 186,
+      "remain": 121,
       "total": 300,
       "prizes": [
         {
           "name": "A賞 BX-00黃金神杖(未拆袋+無外盒)★",
-          "remaining": 1,
+          "remaining": 0,
           "total": 1
         },
         {
@@ -64799,7 +64799,7 @@
         },
         {
           "name": "C賞 BX-49 蒼龍突擊★",
-          "remaining": 1,
+          "remaining": 0,
           "total": 1
         },
         {
@@ -64814,12 +64814,12 @@
         },
         {
           "name": "F賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 183,
+          "remaining": 120,
           "total": 294
         },
         {
           "name": "合計",
-          "remaining": 186,
+          "remaining": 121,
           "total": 300
         }
       ]
@@ -69568,7 +69568,7 @@
   },
   "43537": {
     "snapshot": {
-      "price": 315,
+      "price": 299,
       "remain": 30,
       "total": 30,
       "prizes": [
@@ -72378,7 +72378,7 @@
   },
   "44328": {
     "snapshot": {
-      "price": 250,
+      "price": 199,
       "remain": 30,
       "total": 30,
       "prizes": [
@@ -72545,6 +72545,31 @@
         {
           "name": "合計",
           "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44531": {
+    "snapshot": {
+      "price": 80,
+      "remain": 18,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 17,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 18,
           "total": 20
         }
       ]
