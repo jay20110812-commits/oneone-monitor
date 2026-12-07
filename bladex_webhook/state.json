@@ -69348,7 +69348,7 @@
   },
   "43424": {
     "snapshot": {
-      "price": 399,
+      "price": 340,
       "remain": 74,
       "total": 74,
       "prizes": [
@@ -69394,7 +69394,7 @@
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1796655677.3078556
   },
   "43411": {
     "snapshot": {
@@ -72504,7 +72504,7 @@
   "44507": {
     "snapshot": {
       "price": 250,
-      "remain": 30,
+      "remain": 24,
       "total": 30,
       "prizes": [
         {
@@ -72514,12 +72514,12 @@
         },
         {
           "name": "B賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 29,
+          "remaining": 23,
           "total": 29
         },
         {
           "name": "合計",
-          "remaining": 30,
+          "remaining": 24,
           "total": 30
         }
       ]
@@ -72584,6 +72584,56 @@
       "prizes": [
         {
           "name": "A賞【不限版本】BX-53 All-in-One Set★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 29,
+          "total": 29
+        },
+        {
+          "name": "合計",
+          "remaining": 30,
+          "total": 30
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44570": {
+    "snapshot": {
+      "price": 80,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44565": {
+    "snapshot": {
+      "price": 199,
+      "remain": 30,
+      "total": 30,
+      "prizes": [
+        {
+          "name": "A賞 CX-20客製化套組C(不分版本)★",
           "remaining": 1,
           "total": 1
         },
