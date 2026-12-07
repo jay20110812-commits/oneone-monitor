@@ -69994,7 +69994,7 @@
   "43664": {
     "snapshot": {
       "price": 350,
-      "remain": 23,
+      "remain": 22,
       "total": 74,
       "prizes": [
         {
@@ -70004,7 +70004,7 @@
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 3,
+          "remaining": 2,
           "total": 6
         },
         {
@@ -70034,12 +70034,12 @@
         },
         {
           "name": "合計",
-          "remaining": 23,
+          "remaining": 22,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1796025285.5012069
+    "last_notified_at": 1796657073.413527
   },
   "43661": {
     "snapshot": {
