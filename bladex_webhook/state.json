@@ -67454,7 +67454,7 @@
   "42890": {
     "snapshot": {
       "price": 350,
-      "remain": 121,
+      "remain": 116,
       "total": 191,
       "prizes": [
         {
@@ -67469,7 +67469,7 @@
         },
         {
           "name": "B賞 UX-15 鮫鯊狂鱗改造組★",
-          "remaining": 1,
+          "remaining": 0,
           "total": 2
         },
         {
@@ -67504,17 +67504,17 @@
         },
         {
           "name": "I賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 104,
+          "remaining": 100,
           "total": 165
         },
         {
           "name": "合計",
-          "remaining": 121,
+          "remaining": 116,
           "total": 191
         }
       ]
     },
-    "last_notified_at": 1794733844.8610988
+    "last_notified_at": 1796947082.75576
   },
   "43015": {
     "snapshot": {
@@ -69494,7 +69494,7 @@
   "43462": {
     "snapshot": {
       "price": 360,
-      "remain": 47,
+      "remain": 45,
       "total": 74,
       "prizes": [
         {
@@ -69509,7 +69509,7 @@
         },
         {
           "name": "C賞 BEYBLADE LOGO 手提包(可收納戰鬥盤)",
-          "remaining": 2,
+          "remaining": 1,
           "total": 2
         },
         {
@@ -69519,7 +69519,7 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 8,
+          "remaining": 7,
           "total": 15
         },
         {
@@ -69534,12 +69534,12 @@
         },
         {
           "name": "合計",
-          "remaining": 47,
+          "remaining": 45,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1795736559.2551086
+    "last_notified_at": 1796947081.2381153
   },
   "43460": {
     "snapshot": {
@@ -72703,7 +72703,7 @@
   },
   "44341": {
     "snapshot": {
-      "price": 250,
+      "price": 199,
       "remain": 30,
       "total": 30,
       "prizes": [
@@ -72821,6 +72821,106 @@
           "name": "合計",
           "remaining": 74,
           "total": 74
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44681": {
+    "snapshot": {
+      "price": 199,
+      "remain": 30,
+      "total": 30,
+      "prizes": [
+        {
+          "name": "A賞 CX-20客製化套組C(日版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 29,
+          "total": 29
+        },
+        {
+          "name": "合計",
+          "remaining": 30,
+          "total": 30
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44657": {
+    "snapshot": {
+      "price": 199,
+      "remain": 30,
+      "total": 30,
+      "prizes": [
+        {
+          "name": "A賞 CX-20客製化套組C(不分版本)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 29,
+          "total": 29
+        },
+        {
+          "name": "合計",
+          "remaining": 30,
+          "total": 30
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44680": {
+    "snapshot": {
+      "price": 80,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44660": {
+    "snapshot": {
+      "price": 220,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺CX-00巴哈姆特爆擊BK1-50I黑金限定版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
         }
       ]
     },
