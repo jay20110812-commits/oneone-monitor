@@ -45244,7 +45244,7 @@
   },
   "39039": {
     "snapshot": {
-      "price": 199,
+      "price": 150,
       "remain": 160,
       "total": 160,
       "prizes": [
@@ -69943,7 +69943,7 @@
   },
   "43647": {
     "snapshot": {
-      "price": 430,
+      "price": 399,
       "remain": 71,
       "total": 74,
       "prizes": [
@@ -69989,7 +69989,7 @@
         }
       ]
     },
-    "last_notified_at": 1794509357.0425973
+    "last_notified_at": 1796887812.3900888
   },
   "43664": {
     "snapshot": {
