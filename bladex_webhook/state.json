@@ -59763,7 +59763,7 @@
   },
   "41201": {
     "snapshot": {
-      "price": 299,
+      "price": 245,
       "remain": 150,
       "total": 150,
       "prizes": [
@@ -59824,7 +59824,7 @@
         }
       ]
     },
-    "last_notified_at": 1795668900.4208527
+    "last_notified_at": 1796887125.1762865
   },
   "41218": {
     "snapshot": {
@@ -65598,7 +65598,7 @@
   },
   "42645": {
     "snapshot": {
-      "price": 339,
+      "price": 288,
       "remain": 30,
       "total": 30,
       "prizes": [
@@ -70568,7 +70568,7 @@
   },
   "43805": {
     "snapshot": {
-      "price": 350,
+      "price": 288,
       "remain": 190,
       "total": 190,
       "prizes": [
@@ -70634,7 +70634,7 @@
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1796887126.2871437
   },
   "43842": {
     "snapshot": {
