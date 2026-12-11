@@ -72979,12 +72979,12 @@
   "44691": {
     "snapshot": {
       "price": 299,
-      "remain": 21,
+      "remain": 18,
       "total": 74,
       "prizes": [
         {
           "name": "A賞 DMM限定 UX-00異色版 戰鬥陀螺★",
-          "remaining": 2,
+          "remaining": 1,
           "total": 6
         },
         {
@@ -73004,12 +73004,12 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 3,
+          "remaining": 2,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 6,
+          "remaining": 5,
           "total": 18
         },
         {
@@ -73019,12 +73019,12 @@
         },
         {
           "name": "合計",
-          "remaining": 21,
+          "remaining": 18,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1797002126.4392216
+    "last_notified_at": 1797003516.2917068
   },
   "44690": {
     "snapshot": {
