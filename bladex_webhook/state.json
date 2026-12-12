@@ -72679,7 +72679,7 @@
   "44492": {
     "snapshot": {
       "price": 80,
-      "remain": 20,
+      "remain": 19,
       "total": 20,
       "prizes": [
         {
@@ -72689,12 +72689,12 @@
         },
         {
           "name": "B賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 19,
+          "remaining": 18,
           "total": 19
         },
         {
           "name": "合計",
-          "remaining": 20,
+          "remaining": 19,
           "total": 20
         }
       ]
@@ -72929,7 +72929,7 @@
   "44687": {
     "snapshot": {
       "price": 299,
-      "remain": 68,
+      "remain": 67,
       "total": 74,
       "prizes": [
         {
@@ -72959,7 +72959,7 @@
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 16,
+          "remaining": 15,
           "total": 18
         },
         {
@@ -72969,12 +72969,12 @@
         },
         {
           "name": "合計",
-          "remaining": 68,
+          "remaining": 67,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1797119887.6726413
   },
   "44691": {
     "snapshot": {
@@ -73196,6 +73196,56 @@
           "name": "合計",
           "remaining": 30,
           "total": 30
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44708": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺BX-55隨機強化組Vol.12(日版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44716": {
+    "snapshot": {
+      "price": 80,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
         }
       ]
     },
