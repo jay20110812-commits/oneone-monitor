@@ -73028,7 +73028,7 @@
   },
   "44690": {
     "snapshot": {
-      "price": 330,
+      "price": 290,
       "remain": 74,
       "total": 74,
       "prizes": [
@@ -73074,7 +73074,7 @@
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1797224922.5514162
   },
   "44685": {
     "snapshot": {
