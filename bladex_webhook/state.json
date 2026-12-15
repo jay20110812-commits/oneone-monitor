@@ -67694,7 +67694,7 @@
   "43035": {
     "snapshot": {
       "price": 280,
-      "remain": 58,
+      "remain": 52,
       "total": 74,
       "prizes": [
         {
@@ -67704,7 +67704,7 @@
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 5,
+          "remaining": 4,
           "total": 6
         },
         {
@@ -67719,27 +67719,27 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 13,
+          "remaining": 12,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 15,
+          "remaining": 14,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 15,
+          "remaining": 12,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 58,
+          "remaining": 52,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1797286632.2245555
+    "last_notified_at": 1797352809.366012
   },
   "43043": {
     "snapshot": {
@@ -73029,17 +73029,17 @@
   "44690": {
     "snapshot": {
       "price": 290,
-      "remain": 74,
+      "remain": 60,
       "total": 74,
       "prizes": [
         {
           "name": "A賞 DMM限定 UX-00異色版 戰鬥陀螺★",
-          "remaining": 6,
+          "remaining": 5,
           "total": 6
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 6,
+          "remaining": 5,
           "total": 6
         },
         {
@@ -73049,32 +73049,32 @@
         },
         {
           "name": "D賞 極限造型收納盒收納盒(全3款)",
-          "remaining": 9,
+          "remaining": 7,
           "total": 9
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 15,
+          "remaining": 12,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 18,
+          "remaining": 15,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 18,
+          "remaining": 14,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 74,
+          "remaining": 60,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1797224922.5514162
+    "last_notified_at": 1797352808.0630105
   },
   "44685": {
     "snapshot": {
@@ -73354,7 +73354,7 @@
   "44784": {
     "snapshot": {
       "price": 280,
-      "remain": 35,
+      "remain": 27,
       "total": 74,
       "prizes": [
         {
@@ -73364,27 +73364,27 @@
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 3,
+          "remaining": 2,
           "total": 6
         },
         {
           "name": "C賞 BEYBLADE LOGO 手提包(可收納戰鬥盤)",
-          "remaining": 1,
+          "remaining": 0,
           "total": 2
         },
         {
           "name": "D賞 極限造型收納盒收納盒(全3款)",
-          "remaining": 6,
+          "remaining": 5,
           "total": 9
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 4,
+          "remaining": 3,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 10,
+          "remaining": 6,
           "total": 18
         },
         {
@@ -73394,8 +73394,383 @@
         },
         {
           "name": "合計",
-          "remaining": 35,
+          "remaining": 27,
           "total": 74
+        }
+      ]
+    },
+    "last_notified_at": 1797352806.6134598
+  },
+  "44837": {
+    "snapshot": {
+      "price": 120,
+      "remain": 19,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺UX-00隕星龍騎士 3-70J★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 18,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 19,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44827": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺UX-00隕星龍騎士 3-70J★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44820": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺UX-00隕星龍騎士 3-70J★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44819": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺UX-00隕星龍騎士 3-70J★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44849": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺UX-00隕星龍騎士 3-70J★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44839": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺BX-00獨眼巨人之眼 7-55FB★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44838": {
+    "snapshot": {
+      "price": 99,
+      "remain": 15,
+      "total": 15,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺 旋風發射器 白金版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 14,
+          "total": 14
+        },
+        {
+          "name": "合計",
+          "remaining": 15,
+          "total": 15
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44830": {
+    "snapshot": {
+      "price": 99,
+      "remain": 14,
+      "total": 15,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺 旋風發射器 白金版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 13,
+          "total": 14
+        },
+        {
+          "name": "合計",
+          "remaining": 14,
+          "total": 15
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44826": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺BX-00獨眼巨人之眼 7-55FB★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44825": {
+    "snapshot": {
+      "price": 99,
+      "remain": 15,
+      "total": 15,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺 旋風發射器 白金版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 14,
+          "total": 14
+        },
+        {
+          "name": "合計",
+          "remaining": 15,
+          "total": 15
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44824": {
+    "snapshot": {
+      "price": 99,
+      "remain": 15,
+      "total": 15,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺 旋風發射器 白金版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 14,
+          "total": 14
+        },
+        {
+          "name": "合計",
+          "remaining": 15,
+          "total": 15
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44823": {
+    "snapshot": {
+      "price": 99,
+      "remain": 15,
+      "total": 15,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺 旋風發射器 白金版★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 14,
+          "total": 14
+        },
+        {
+          "name": "合計",
+          "remaining": 15,
+          "total": 15
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44822": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺BX-00獨眼巨人之眼 7-55FB★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44821": {
+    "snapshot": {
+      "price": 120,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 戰鬥陀螺BX-00獨眼巨人之眼 7-55FB★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
+        }
+      ]
+    },
+    "last_notified_at": 0.0
+  },
+  "44800": {
+    "snapshot": {
+      "price": 80,
+      "remain": 20,
+      "total": 20,
+      "prizes": [
+        {
+          "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
+          "remaining": 1,
+          "total": 1
+        },
+        {
+          "name": "B賞 不限IP一番賞小賞(隨機一款)",
+          "remaining": 19,
+          "total": 19
+        },
+        {
+          "name": "合計",
+          "remaining": 20,
+          "total": 20
         }
       ]
     },
