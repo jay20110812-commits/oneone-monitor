@@ -73029,17 +73029,17 @@
   "44690": {
     "snapshot": {
       "price": 290,
-      "remain": 60,
+      "remain": 48,
       "total": 74,
       "prizes": [
         {
           "name": "A賞 DMM限定 UX-00異色版 戰鬥陀螺★",
-          "remaining": 5,
+          "remaining": 4,
           "total": 6
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 5,
+          "remaining": 4,
           "total": 6
         },
         {
@@ -73049,32 +73049,32 @@
         },
         {
           "name": "D賞 極限造型收納盒收納盒(全3款)",
-          "remaining": 7,
+          "remaining": 6,
           "total": 9
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 12,
+          "remaining": 9,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 15,
+          "remaining": 12,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 14,
+          "remaining": 11,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 60,
+          "remaining": 48,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1797352808.0630105
+    "last_notified_at": 1797353527.21483
   },
   "44685": {
     "snapshot": {
