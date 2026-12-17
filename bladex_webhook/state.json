@@ -73804,7 +73804,7 @@
   "44864": {
     "snapshot": {
       "price": 280,
-      "remain": 74,
+      "remain": 67,
       "total": 74,
       "prizes": [
         {
@@ -73814,7 +73814,7 @@
         },
         {
           "name": "B賞 DMM限定色 旋風發射器☆★",
-          "remaining": 6,
+          "remaining": 5,
           "total": 6
         },
         {
@@ -73824,7 +73824,7 @@
         },
         {
           "name": "D賞 極限造型收納盒收納盒(全3款)",
-          "remaining": 9,
+          "remaining": 8,
           "total": 9
         },
         {
@@ -73834,22 +73834,22 @@
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 18,
+          "remaining": 14,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 18,
+          "remaining": 17,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 74,
+          "remaining": 67,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1797516610.4264433
   },
   "44907": {
     "snapshot": {
@@ -73904,7 +73904,7 @@
   "44912": {
     "snapshot": {
       "price": 99,
-      "remain": 15,
+      "remain": 14,
       "total": 15,
       "prizes": [
         {
@@ -73914,12 +73914,12 @@
         },
         {
           "name": "B賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 14,
+          "remaining": 13,
           "total": 14
         },
         {
           "name": "合計",
-          "remaining": 15,
+          "remaining": 14,
           "total": 15
         }
       ]
