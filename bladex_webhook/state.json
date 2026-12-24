@@ -73129,7 +73129,7 @@
   "44700": {
     "snapshot": {
       "price": 280,
-      "remain": 35,
+      "remain": 31,
       "total": 74,
       "prizes": [
         {
@@ -73154,27 +73154,27 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 5,
+          "remaining": 4,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 13,
+          "remaining": 11,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 6,
+          "remaining": 5,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 35,
+          "remaining": 31,
           "total": 74
         }
       ]
     },
-    "last_notified_at": 1798032863.318957
+    "last_notified_at": 1798096667.6038601
   },
   "44701": {
     "snapshot": {
