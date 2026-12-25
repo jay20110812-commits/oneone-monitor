@@ -73754,22 +73754,22 @@
   "44800": {
     "snapshot": {
       "price": 80,
-      "remain": 19,
+      "remain": 12,
       "total": 20,
       "prizes": [
         {
           "name": "A賞 BX-54 齊格・超荷 0-70LP(代理版)★",
-          "remaining": 1,
+          "remaining": 0,
           "total": 1
         },
         {
           "name": "B賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 18,
+          "remaining": 12,
           "total": 19
         },
         {
           "name": "合計",
-          "remaining": 19,
+          "remaining": 12,
           "total": 20
         }
       ]
@@ -73954,7 +73954,7 @@
   "44973": {
     "snapshot": {
       "price": 320,
-      "remain": 75,
+      "remain": 64,
       "total": 75,
       "prizes": [
         {
@@ -73964,7 +73964,7 @@
         },
         {
           "name": "A賞 DMM限定 UX-00異色版 戰鬥陀螺★",
-          "remaining": 6,
+          "remaining": 5,
           "total": 6
         },
         {
@@ -73984,32 +73984,32 @@
         },
         {
           "name": "E賞 橡膠手環(全5種)",
-          "remaining": 15,
+          "remaining": 12,
           "total": 15
         },
         {
           "name": "F賞 透明資料夾＆戰鬥通行證替換紙(全6種)",
-          "remaining": 18,
+          "remaining": 16,
           "total": 18
         },
         {
           "name": "G賞 壓克力鑰匙圈＆貼(全6種)",
-          "remaining": 18,
+          "remaining": 13,
           "total": 18
         },
         {
           "name": "合計",
-          "remaining": 75,
+          "remaining": 64,
           "total": 75
         }
       ]
     },
-    "last_notified_at": 0.0
+    "last_notified_at": 1798220277.664866
   },
   "44979": {
     "snapshot": {
       "price": 120,
-      "remain": 20,
+      "remain": 19,
       "total": 20,
       "prizes": [
         {
@@ -74019,12 +74019,12 @@
         },
         {
           "name": "B賞 不限IP一番賞小賞(隨機一款)",
-          "remaining": 19,
+          "remaining": 18,
           "total": 19
         },
         {
           "name": "合計",
-          "remaining": 20,
+          "remaining": 19,
           "total": 20
         }
       ]
